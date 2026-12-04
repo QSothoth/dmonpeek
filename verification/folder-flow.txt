@@ -1,0 +1,12 @@
+PASS round 1: field-report.html, pointer open and close
+PASS round 1: field.geojson, pointer open and close
+PASS round 1: interactive-sample.html, pointer open and close
+PASS round 2: field-report.html, pointer open and close
+PASS round 2: field.geojson, pointer open and close
+PASS round 2: interactive-sample.html, pointer open and close
+PASS round 3: field-report.html, pointer open and close
+PASS round 3: field.geojson, pointer open and close
+PASS round 3: interactive-sample.html, pointer open and close
+PASS round 4: field-report.html, pointer open and close
+PASS round 4: field.geojson, pointer open and close
+PASS round 4: interactive-sample.html, pointer open and close

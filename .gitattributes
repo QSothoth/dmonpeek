@@ -1,0 +1,5 @@
+# Preserve the byte representation of MIME and binary test samples on checkout.
+*.eml binary
+*.epub binary
+*.msg binary
+tests/fixtures/binary-tetrahedron.stl binary

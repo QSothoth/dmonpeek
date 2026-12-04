@@ -1,0 +1,35 @@
+PASS round 1: field-report.html, pointer open and close
+PASS round 1: field.geojson, pointer open and close
+PASS round 1: interactive-sample.html, pointer open and close
+PASS round 2: field-report.html, pointer open and close
+PASS round 2: field.geojson, pointer open and close
+PASS round 2: interactive-sample.html, pointer open and close
+PASS round 3: field-report.html, pointer open and close
+PASS round 3: field.geojson, pointer open and close
+PASS round 3: interactive-sample.html, pointer open and close
+PASS round 4: field-report.html, pointer open and close
+PASS round 4: field.geojson, pointer open and close
+PASS round 4: interactive-sample.html, pointer open and close
+PASS deselection, focus return, Drive controls, folder names and direct-link recovery
+PASS field-report.html
+PASS interactive-sample.html
+PASS legacy.htm
+PASS observation.eml
+PASS workshop.msg
+PASS field-notes.epub
+PASS pyramid.obj
+PASS tetrahedron.stl
+PASS binary-tetrahedron.stl
+PASS workbook.ipynb
+PASS trail.gpx
+PASS field.geojson
+PASS schedule.ics
+PASS contact.vcf
+PASS interview.srt
+PASS interview.vtt
+PASS subscriptions.opml
+PASS English Chrome on Chinese Drive, coordinate bounds, double-click and Space
+PASS permission, size, unsupported file, folder selection, Escape, reopen and narrow viewport
+PASS zh-CN Chrome on English Drive
+PASS zh-TW Chrome on English Drive
+PASS fr Chrome on English Drive

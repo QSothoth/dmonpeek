@@ -1,0 +1,21 @@
+{
+  "name": "dmonpeek",
+  "version": "0.1.0",
+  "description": "Local previews for specialist files in Google Drive.",
+  "scripts": {
+    "test": "npm run build && python tests/browser.py",
+    "build": "node tools/build.mjs",
+    "package": "npm run build && python tools/package.py"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "cfb": "1.2.2",
+    "dompurify": "3.5.1",
+    "fflate": "0.8.3",
+    "postal-mime": "4.2.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

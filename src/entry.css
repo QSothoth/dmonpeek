@@ -1,0 +1,10 @@
+:host { position:fixed; right:24px; bottom:24px; z-index:2147483646; display:inline-flex; width:44px; height:44px; color:#3c4043; }
+button { display:grid; place-items:center; width:44px; height:44px; padding:6px; border:0; border-radius:50%; background:#e4f1e9; box-shadow:0 1px 4px #24382d40; color:inherit; cursor:pointer; }
+button:hover, button:focus-visible { background:#d7eade; color:#254f40; }
+button:focus-visible { outline:2px solid #24664d; outline-offset:1px; }
+svg { display:block; width:20px; height:20px; }
+
+:host([hidden]) { display:none !important; }
+@media(prefers-color-scheme:dark) { :host { color:#254f40; } }
+button { touch-action:none; user-select:none; }
+button:active { cursor:grabbing; }

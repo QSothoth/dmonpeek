@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+  color: #202823;
+  background: white;
+}
+body {
+  font:
+    16px/1.58 system-ui,
+    sans-serif;
+  margin: 24px;
+  overflow-wrap: anywhere;
+}
+body.reading {
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 60px) clamp(16px, 5vw, 56px);
+  max-width: 900px;
+}
+.reading h1 {
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.65em;
+}
+.reading h2 {
+  font-size: 23px;
+  line-height: 1.3;
+}
+.reading header p {
+  margin: 4px 0;
+}
+.reading hr {
+  border: 0;
+  border-top: 1px solid #d7ded8;
+  margin: 24px 0;
+}
+.reading pre {
+  background: #f5f7f4;
+  border-radius: 6px;
+  padding: 16px;
+}
+img,
+svg {
+  max-width: 100%;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+::selection {
+  background: #c9e4d3;
+}
+body.reading:has(.atlas) {
+  max-width: 1080px;
+}
+.atlas header {
+  margin-bottom: 1.5rem;
+}
+.atlas header p,
+.atlas footer span {
+  color: #52646c;
+}
+.atlas svg {
+  width: 100%;
+  display: block;
+}
+.atlas svg text {
+  font:
+    12px system-ui,
+    sans-serif;
+  fill: #42575e;
+  stroke: none;
+}
+.atlas .graticule path {
+  fill: none;
+  stroke: #cdd9dd;
+  stroke-width: 1;
+  stroke-dasharray: 4 5;
+}
+.atlas footer {
+  border-top: 1px solid #d7e0e3;
+  padding-top: 1em;
+  margin-top: 1em;
+  font-variant-numeric: tabular-nums;
+}
+.atlas footer p {
+  margin: 0.25em 0;
+}
+.record-group { content-visibility: auto; contain-intrinsic-block-size: auto var(--group-height); }
+@media print { .record-group { content-visibility: visible; } }

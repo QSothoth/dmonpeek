@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "DmonPeek for Google Drive",
+  "version": "0.1.0",
+  "description": "Preview reports, email, ebooks, 3D models, notebooks, maps and other specialist files in Google Drive.",
+  "host_permissions": [
+    "https://drive.google.com/*",
+    "https://drive.usercontent.google.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://drive.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png",
+    "32": "icons/32.png"
+  },
+  "sandbox": {
+    "pages": [
+      "reader.html"
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "reader.html"
+      ],
+      "matches": [
+        "https://drive.google.com/*"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "sandbox": "sandbox allow-scripts; default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src about:; form-action 'none'; base-uri 'none'"
+  }
+}

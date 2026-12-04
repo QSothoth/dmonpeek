@@ -1,0 +1,51 @@
+:host {
+  all:initial; color-scheme:light;
+  --stage:#fff; --ink:#202124; --muted:#53605b;
+  --active:#d7eade; --active-ink:#254f40;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+button,dialog {font:15px/1.4 system-ui,sans-serif}
+dialog {position:fixed;inset:0;margin:auto;width:min(1152px,calc(100vw - 64px));height:min(920px,84dvh);border-radius:18px;box-shadow:0 14px 48px #20212435;max-width:none;max-height:none;padding:0;overflow:hidden;border:0;background:var(--stage);color:var(--ink)}
+dialog[open] {display:flex;flex-direction:column}
+dialog::backdrop {background:rgb(32 33 36 / 22%)}
+@media(prefers-reduced-motion:no-preference) {
+  dialog[open] {animation:appear 135ms ease-out}
+  @keyframes appear {from {opacity:0;transform:translateY(6px)} to {opacity:1;transform:none}}
+}
+header {display:flex;flex:none;align-items:center;border-bottom:1px solid #dfe4e1;gap:12px;height:52px;padding:0 20px}
+strong {min-width:0;font-size:16px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button {cursor:pointer;white-space:nowrap;border:1px solid #818683;border-radius:20px;background:transparent;color:var(--ink);padding:8px 16px}
+button:hover {background:#eef3ef}
+button:focus-visible {outline:2px solid var(--active-ink);outline-offset:2px}
+button.back {width:40px;height:40px;flex:none;display:grid;place-items:center;border:0;border-radius:50%;padding:8px}
+.back svg {width:22px;fill:none;stroke:currentColor;stroke-width:2}
+header button:last-child {margin-left:auto}
+header .dependency {font-size:13px;color:var(--muted)}
+dialog > p {padding:16px 24px}
+dialog > button {align-self:flex-start;margin:0 24px;background:var(--active);color:var(--active-ink)}
+dialog > button:hover {background:#c5decf}
+iframe {display:block;align-self:center;flex:1;min-height:0;width:100%;margin:0;border:0;border-radius:4px;background:white}
+@media(max-width:650px) {
+  dialog {width:calc(100vw - 20px);height:88dvh;border-radius:14px}
+  iframe {width:100%;margin:0;border-radius:0}
+  header {height:52px;padding:0 8px;gap:8px}
+  header .dependency {font-size:12px;max-width:8em}
+}
+header {height:62px;gap:6px;padding:0 16px;background:white}
+.brand {display:inline-flex;align-items:center;gap:6px;color:#254f40;font:600 15px system-ui;letter-spacing:-.4px;padding-right:14px;border-right:1px solid #dce3df}
+.brand svg {width:24px;height:24px}
+header strong {margin:0 auto 0 8px;font-size:14px}
+header button:last-child {margin-left:0}
+dialog {background:#f4f6f5}
+iframe {width:calc(100% - 40px);margin:16px 0 20px;border:1px solid #e0e5e2;border-radius:9px}
+dialog.expanded {width:100vw;height:100dvh;border-radius:0}
+@media(max-width:650px) {
+  header {height:54px;gap:2px;padding:0 6px}
+  .brand {padding-right:5px}
+  .brand span {display:none}
+  header button {padding:5px 8px}
+  button.back {width:34px;height:36px}
+  iframe {width:calc(100% - 16px);margin:8px 0}
+}
+dialog.retained:not([open]) { display:flex;flex-direction:column;visibility:hidden;pointer-events:none }

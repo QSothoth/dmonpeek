@@ -1,0 +1,20 @@
+PASS live Drive: field-report.html
+PASS live Drive: legacy.htm
+PASS live Drive: observation.eml
+PASS live Drive: workshop.msg
+PASS live Drive: field-notes.epub
+PASS live Drive: pyramid.obj
+PASS live Drive: tetrahedron.stl
+PASS live Drive: binary-tetrahedron.stl
+PASS live Drive: workbook.ipynb
+PASS live Drive: trail.gpx
+PASS live Drive: field.geojson
+PASS live Drive: schedule.ics
+PASS live Drive: contact.vcf
+PASS live Drive: interview.srt
+PASS live Drive: interview.vtt
+PASS live Drive: subscriptions.opml
+PASS live Drive: folder selection
+
+Additional production case (separate run)
+PASS live Drive: interactive-sample.html (static SVG, run embedded script, change station, restore static view)

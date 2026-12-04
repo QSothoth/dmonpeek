@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Station readings</title>
+<h1>Station readings</h1>
+<svg aria-label="Station elevation" viewBox="0 0 160 64" width="160"><path fill="#176a67" d="M0 55L42 31L89 45L136 11L160 22V64H0Z"/></svg>
+<p id="station">Select a station</p><button id="next">Next station</button>
+<script>
+const station = document.getElementById('station');
+station.textContent = 'North inlet';
+document.getElementById('next').onclick = () => { station.textContent = 'South inlet'; };
+</script></html>

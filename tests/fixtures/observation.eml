@@ -1,0 +1,52 @@
+From: Morgan Chen <morgan@example.invalid>
+To: Field team <field@example.invalid>
+Subject: Field notes =?utf-8?b?wrcg5r2u5rGQ?=
+Date: Fri, 04 Sep 2026 09:30:00 -0700
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7192706574743818851=="
+
+--===============7192706574743818851==
+Content-Type: multipart/alternative;
+ boundary="===============3873154064342279013=="
+
+--===============3873154064342279013==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Tide reached the marker.
+
+--===============3873154064342279013==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============2936158263066725550=="
+
+--===============2936158263066725550==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<p>Tide reached the <b>marker</b>.</p><img alt=3D"Map" src=3D"cid:map"><img a=
+lt=3D"Remote" src=3D"https://drive.google.com/tracker.gif">
+
+--===============2936158263066725550==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="map.png"
+Content-ID: <map>
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/eioA
+AAAASUVORK5CYII=
+
+--===============2936158263066725550==--
+
+--===============3873154064342279013==--
+
+--===============7192706574743818851==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename="notes.txt"
+MIME-Version: 1.0
+
+Sample field note.
+
+--===============7192706574743818851==--
