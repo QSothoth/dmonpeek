@@ -25,7 +25,11 @@ HTML opens as a static preview. Choose **Enable interaction** to run a trusted r
 
 The general input limit is 8 MiB. Subtitle and outline files have a 4 MiB limit. Mesh previews accept up to 60,000 triangles. The reader needs permission to retrieve the selected file from Google. Drive account selection, download restrictions, interstitials and future changes to Drive's UI can affect availability.
 
-## Install locally
+## Install
+
+Install [DmonPeek for Google Drive](https://chromewebstore.google.com/detail/dmonpeek-for-google-drive/ncfadfeifcpfhlgfpocmbaollhaobfhk) from the Chrome Web Store, then refresh your Drive tab.
+
+### Install locally (optional)
 
 1. Download the extension ZIP from [GitHub Releases](https://github.com/QSothoth/dmonpeek/releases/latest) and unzip it, or build it from source with the commands below.
 2. In desktop Chrome, open `chrome://extensions`, enable Developer mode and choose **Load unpacked**.
