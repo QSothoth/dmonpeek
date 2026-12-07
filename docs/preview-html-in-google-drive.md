@@ -20,7 +20,7 @@ The viewer starts in static mode. For a report you created or trust, **Enable in
 
 ## Keep an n8n report as HTML in Google Drive
 
-Already generating an HTML report in n8n? Save it as a file, not as a Google Doc. If your workflow already has a binary HTML output, configure the Google Drive node to use **File → Upload**. Set **Input Data Field Name** to that binary property and **File Name** to `report.html`. If the workflow outputs only a text field, first convert the HTML to a binary file with MIME type `text/html`. See the [n8n Drive upload options](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googledrive/file-operations/#upload).
+Already generating an HTML report in n8n? Save it as a file, not as a Google Doc. If your workflow already has a binary HTML output, configure the Google Drive node to use **File → Upload**. Set **Input Data Field Name** to that binary property and **File Name** to a dated name such as `research-report-2026-12-07.html` if you archive a new report each day. If the workflow outputs only a text field, first convert the HTML to a binary file with MIME type `text/html`. See the [n8n Drive upload options](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googledrive/file-operations/#upload-a-file).
 
 Check that Drive shows an actual `.html` file before trying to preview it. This is useful when you save a new report every day and want to read it without downloading another copy. If you only need a fixed snapshot to send to someone else, PDF may be simpler.
 
