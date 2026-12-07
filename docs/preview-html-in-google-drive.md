@@ -2,6 +2,10 @@
 
 If Google Drive shows your HTML report as source code, you can read the rendered report in your Drive folder with [DmonPeek for Google Drive](https://chromewebstore.google.com/detail/dmonpeek-for-google-drive/ncfadfeifcpfhlgfpocmbaollhaobfhk?utm_source=github_guide&utm_medium=referral&utm_campaign=dmonpeek_launch) in desktop Chrome. This is for viewing a file that already lives in Drive, not for publishing a website or changing how a shared link opens for other people.
 
+![The HTML source of field-report.html beside the formatted DmonPeek table, showing East Inlet at 15.2 °C](dmonpeek-html-preview-comparison.png)
+
+The comparison uses one synthetic report. The right panel is a screenshot from the extension's local browser test.
+
 ## Try it with a sample report
 
 1. Install DmonPeek from the Chrome Web Store and refresh your Google Drive tab.
@@ -9,8 +13,6 @@ If Google Drive shows your HTML report as source code, you can read the rendered
 3. Read the report in the preview card. Press **Esc** to return to the same folder.
 
 Don't have a report handy? Open the [sample field report on GitHub](https://github.com/QSothoth/dmonpeek/blob/84278e31297bcd26b529bb03558d3e31e150aba0/tests/fixtures/field-report.html), select **Download raw file**, and upload that sample to Drive once. Open it there and look for **North Sound field survey** and the **Station observations** table. This one-time sample download is only for the demo; you don't have to download reports already stored in Drive.
-
-![DmonPeek displaying the North Sound field report and its table inside Google Drive](../store/preview.png)
 
 ## If parts of the report are missing
 
