@@ -2,6 +2,8 @@
 
 **DmonPeek for Google Drive** is the first DmonPeek extension. Preview specialist files inside Google Drive in desktop Chrome. Select a file and click the leaf-eye icon in the lower-right corner, double-click a supported file in a folder, select it and press Space, or visit its Drive file link. The preview opens in a card above the file list. Its toolbar offers full screen and reload. Reopening the last file in the same tab within one minute can reuse its preview. Drag the icon to reposition it. Press Escape or click outside the card to return to Drive.
 
+**Trying to read a report that opens as source code?** [Preview an HTML file in Google Drive without downloading it](docs/preview-html-in-google-drive.md), with a sample you can try.
+
 ![A static field report in the DmonPeek reader](store/preview.png)
 
 Viewer controls follow Chrome’s display language. Chinese locales use Simplified Chinese. Other locales use English.
@@ -27,7 +29,7 @@ The general input limit is 8 MiB. Subtitle and outline files have a 4 MiB limit.
 
 ## Install
 
-Install [DmonPeek for Google Drive](https://chromewebstore.google.com/detail/dmonpeek-for-google-drive/ncfadfeifcpfhlgfpocmbaollhaobfhk) from the Chrome Web Store, then refresh your Drive tab.
+Install [DmonPeek for Google Drive](https://chromewebstore.google.com/detail/dmonpeek-for-google-drive/ncfadfeifcpfhlgfpocmbaollhaobfhk?utm_source=github_readme&utm_medium=referral&utm_campaign=dmonpeek_launch) from the Chrome Web Store, then refresh your Drive tab.
 
 ### Install locally (optional)
 
@@ -58,7 +60,7 @@ See [design decisions](DESIGN.md), the [privacy policy](PRIVACY.md) and [store s
 
 ## Why these formats?
 
-Direct user requests include [reading shared HTML](https://www.reddit.com/r/gsuite/comments/1owx9sk/html_file_opens_as_text_if_loaded_from_google/), [inspecting STL files](https://groups.google.com/g/k-12-fablabs/c/C7jKozEbOPI/m/3sIPBHMQBgAJ), [opening archived Outlook mail](https://support.google.com/drive/thread/16527411/export-emails-and-save-into-google-drive-and-open-it?hl=en) and [reading ebooks](https://support.google.com/drive/thread/59777223/why-cant-i-open-my-epub-books?hl=en). STL support currently covers inspection of one model. Browsing a collection by thumbnail is a separate use case.
+Direct user requests include [viewing an HTML file without downloading it](https://support.google.com/drive/thread/77315523/view-html-file-without-downloading?hl=en), [inspecting STL files](https://groups.google.com/g/k-12-fablabs/c/C7jKozEbOPI/m/3sIPBHMQBgAJ), [opening archived Outlook mail](https://support.google.com/drive/thread/16527411/export-emails-and-save-into-google-drive-and-open-it?hl=en) and [reading ebooks](https://support.google.com/drive/thread/59777223/why-cant-i-open-my-epub-books?hl=en). STL support currently covers inspection of one model. Browsing a collection by thumbnail is a separate use case.
 
 Other formats serve adjacent workflows, including reading a route without importing it into a map, inspecting a calendar before importing events, and reading standalone captions. Their inclusion is a product hypothesis. Google publishes a list of [common previewable formats](https://support.google.com/drive/answer/37603); it is not an exhaustive incompatibility list. Drive already offers a [formatted Markdown preview](https://support.google.com/docs/answer/18289341).
 
